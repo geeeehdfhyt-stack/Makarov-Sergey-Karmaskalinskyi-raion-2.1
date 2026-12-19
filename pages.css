@@ -1,0 +1,44 @@
+/* Общие стили для страниц info.html и about.html */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Меню сверху — одинаковое на всех страницах */
+.site-nav {
+  display: flex;
+  gap: 4px;
+  padding: 10px 20px;
+  background: #263238;
+}
+.site-nav a {
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;     /* убираем подчёркивание ссылки */
+}
+.site-nav a:hover { background: rgba(255,255,255,0.15); }
+.site-nav a.current { background: #4CAF50; }   /* текущая страница */
+
+.content {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+.content img {
+  display: block;
+  width: 400px;
+  max-width: 100%;
+  margin: 20px auto;
+  border-radius: 6px;
+}
+.card {
+  padding: 16px 20px;
+  margin: 16px 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}

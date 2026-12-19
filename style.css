@@ -1,0 +1,54 @@
+/* Убираем отступы браузера и растягиваем страницу на весь экран */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Блок на весь экран, текст ровно по центру */
+.hero {
+  height: 100vh;                 /* 100% высоты окна */
+  display: flex;                 /* гибкая раскладка */
+  flex-direction: column;        /* элементы друг под другом */
+  justify-content: center;       /* по центру по вертикали */
+  align-items: center;           /* по центру по горизонтали */
+  text-align: center;
+
+  /* Фон — плавный переход между двумя цветами */
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 10vw;               /* размер зависит от ширины окна */
+  font-weight: 800;
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 2.5vw;
+  opacity: 0.85;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Карта на весь экран */
+#map {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.leaflet-container {
+  font-size: 1rem;
+}
+
